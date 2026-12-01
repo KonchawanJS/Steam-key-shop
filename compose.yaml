@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8080:80"
+    environment:
+      APP_ENV: local
+    volumes:
+      - ./config/config.php:/var/www/html/config/config.php:ro
+      - shop-storage:/var/www/html/storage
+volumes:
+  shop-storage:

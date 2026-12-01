@@ -1,0 +1,10 @@
+/config/config.php
+.env
+/vendor/
+/storage/slips/*
+/storage/covers/*
+/storage/payment/*
+!/storage/slips/.gitkeep
+!/storage/covers/.gitkeep
+!/storage/payment/.gitkeep
+*.log

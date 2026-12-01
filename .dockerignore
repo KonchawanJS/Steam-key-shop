@@ -1,0 +1,6 @@
+.git
+config/config.php
+.env
+storage/slips/*
+storage/covers/*
+storage/payment/*
